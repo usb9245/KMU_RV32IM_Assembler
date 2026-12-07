@@ -13,4 +13,4 @@ python rv_ass.py input.s output.bin
 [review.md](review.md) 문서에 적은대로 검증했습니다.
 
 ### 작동 시연 영상
-[youtu.be]() 업로드해야함
+[https://youtu.be/vZK_x2JV1SI](https://youtu.be/vZK_x2JV1SI) 
